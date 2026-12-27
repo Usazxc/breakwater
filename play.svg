@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="230" viewBox="0 0 1140 230" role="img" aria-labelledby="name">
+<title id="name">BREAKWATER · Play now</title>
+<defs>
+ <linearGradient id="sea" x1="0" y1="0" x2="1" y2=".4"><stop stop-color="#071d2b"/><stop offset="1" stop-color="#115466"/></linearGradient>
+ <pattern id="stripe" patternUnits="userSpaceOnUse" height="14" width="21" patternTransform="skewX(-26)"><rect width="11" height="14" fill="#fdb138"/></pattern>
+ <pattern id="grid" patternUnits="userSpaceOnUse" height="38" width="38"><path d="M0 38V0H38" fill="none" stroke="#75c4c0" stroke-opacity=".17"/></pattern>
+</defs>
+<rect width="1140" height="230" rx="10" fill="url(#sea)"/>
+<rect width="1140" height="230" rx="10" fill="url(#grid)"/>
+<g fill="none" stroke="#62e7d0" stroke-opacity=".24">
+<circle cx="962" cy="115" r="181"/><circle cx="962" cy="115" r="149"/><circle cx="962" cy="115" r="130" stroke-width="9" stroke-dasharray="2 9"/>
+<path d="M962 0V230M750 115H1140M811 10L1113 220M1113 10L811 220"/></g>
+<path d="M0 210L180 184 289 199 434 181 529 191 679 155 745 164 840 186 1012 152 1140 171V223Q1140 230 1130 230H10Q0 230 0 220Z" fill="#09293a" opacity=".75"/>
+<path d="M0 219L180 199 247 215 428 195 589 222 730 197 800 211 996 176 1140 211V220Q1140 230 1130 230H10Q0 230 0 220Z" fill="#061b28"/>
+<g font-family="Arial, Helvetica, sans-serif" font-weight="bold">
+ <rect x="52" y="40" width="79" height="12" fill="url(#stripe)"/>
+ <text x="153" y="53" fill="#82f1d4" font-size="18" letter-spacing="4">RIFT COAST   /   V0.7</text>
+ <text transform="translate(44 141) skewX(-8)" font-weight="900" font-size="89" letter-spacing="-4" fill="#fff3d8">BREAK<tspan fill="#ffb433">WATER</tspan></text>
+ <text x="51" y="181" fill="#d7f4ee" font-size="19" letter-spacing="4">05 MISSIONS   /   05 BOSSES</text>
+ <path d="M805 72H1092L1071 162H784Z" fill="#061823"/>
+ <path d="M805 66H1092L1071 156H784Z" fill="#ffb638"/>
+ <path d="M832 91L865 111 832 131Z" fill="#092536"/>
+ <text x="885" y="123" font-size="34" fill="#092536" letter-spacing="-1">PLAY NOW</text>
+</g></svg>
