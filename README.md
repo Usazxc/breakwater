@@ -2,7 +2,11 @@
 
 [![Play Breakwater now in your browser](./play.svg)](https://usazxc.github.io/breakwater/)
 
-**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11.2　·　[Controls · 操作指南](#controls)
+**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11.3　·　[Controls · 操作指南](#controls)
+
+**Bridges and decks · 桥面与平台**　All ten missions have revised bridge joints. For a quick look, select **4** or **0** and choose **Watch Demo**. Watch the roof panels and bridge markings as the camera turns.
+
+十关都调整了桥面拼缝。按 **4** 选列车关，或按 **0** 选要塞关，点击 **观看演示** 即可查看转动视角时的车顶和桥头标线。原有操作、碰撞范围和画质设置不变。
 
 **Dock markings · 码头标线**　The yellow panels along Black Reef now sit flush with the steel deck without overlapping. The black and yellow stripes on ramps, canopies and cover have smoother edges in motion.
 
@@ -17,6 +21,10 @@
 **第一关 · 黑礁港**　按 **1 → Enter**，右行约 4 米，对准青色箭头松开 **D**，按住 **W** 上坡。按 **D + J** 边跑边打，穿过金色中继器可减少两名增援，沿下坡箭头按 **S** 返回。
 
 ## Screenshots
+
+| **04 · Skyrail · 列车车顶** | **05 · Abyss · 深海平台** | **10 · Citadel · 要塞桥头** |
+| :---: | :---: | :---: |
+| [![Skyrail • skyrail roof](./images/skyrail-roof.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/skyrail-roof.jpg) | [![Abyss • abyss hull](./images/abyss-hull.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/abyss-hull.jpg) | [![Citadel • citadel bridge](./images/citadel-bridge.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/citadel-bridge.jpg) |
 
 [![Black Reef • Fighting for the harbour relay on the upper catwalk](./images/reef-relay.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/reef-relay.jpg)
 
