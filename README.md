@@ -2,7 +2,15 @@
 
 [![Play Breakwater now in your browser](./play.svg)](https://usazxc.github.io/breakwater/)
 
-**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11.3　·　[Controls · 操作指南](#controls)
+**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.12　·　[Controls · 操作指南](#controls)
+
+**02 · Frostline**　Press **2** and choose **Watch Demo** to see the Skimmer ride the lift. To explore on foot or in the Skimmer, hold **W** at the mint arrows near **3, 57 or 105 m**. Cross with **D + J** and return with **S**.
+
+The first and last relays each remove two guards. The lift leads to repairs and ten seconds of overdrive. Jamming the final array also removes one escort and gives you an extra 0.45 seconds to hit Rimewing after a dive. When the ice curtain appears, steer toward the green arrows.
+
+**第二关 · 霜脊雪原**　按 **2** 选关，点 **观看演示** 看悬浮艇搭乘升降台。步行和悬浮艇都可以走高架。在 **3、57、105 米** 左右的青色箭头处松开 **D**，按住 **W** 到顶，按 **D + J** 边打边通过高架，按 **S** 下坡。
+
+首尾两座中继站各削减两名增援，维修站可补充生命或装甲并提供 10 秒火力过载。关闭最后的阵列还能让霜翼少一架护航机，俯冲后多出 0.45 秒反击时间。看到红色冰幕时，按 **W** 或 **S** 移向绿色箭头。
 
 **Bridges and decks · 桥面与平台**　All ten missions have revised bridge joints. For a quick look, select **4** or **0** and choose **Watch Demo**. Watch the roof panels and bridge markings as the camera turns.
 
@@ -21,6 +29,10 @@
 **第一关 · 黑礁港**　按 **1 → Enter**，右行约 4 米，对准青色箭头松开 **D**，按住 **W** 上坡。按 **D + J** 边跑边打，穿过金色中继器可减少两名增援，沿下坡箭头按 **S** 返回。
 
 ## Screenshots
+
+| **02 · Weather radar · 气象雷达站** | **02 · Service lift · 高架维修站** | **02 · Rimewing · 霜翼迎战** |
+| :---: | :---: | :---: |
+| [![Frostline • Weather radar](./images/frost-relay.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/frost-relay.jpg) | [![Frostline • Service lift](./images/frost-lift.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/frost-lift.jpg) | [![Frostline • Rimewing](./images/frost-fan.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/frost-fan.jpg) |
 
 | **04 · Skyrail · 列车车顶** | **05 · Abyss · 深海平台** | **10 · Citadel · 要塞桥头** |
 | :---: | :---: | :---: |
