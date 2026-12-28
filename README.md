@@ -2,7 +2,11 @@
 
 [![Play Breakwater now in your browser](./play.svg)](https://usazxc.github.io/breakwater/)
 
-**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11.1　·　[Controls · 操作指南](#controls)
+**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11.2　·　[Controls · 操作指南](#controls)
+
+**Dock markings · 码头标线**　The yellow panels along Black Reef now sit flush with the steel deck without overlapping. The black and yellow stripes on ramps, canopies and cover have smoother edges in motion.
+
+黑礁港码头两侧的黄色边板与钢板改为拼接，修复移动时黄灰交替闪烁的问题。坡道、雨棚和掩体的黄黑斜纹增加了边缘抗锯齿。操作和画质设置保持不变。
 
 **Combat audio · 打击音效**　Listen for the difference between a shield hit, a shield breaking and a weak-point hit. Land a sweep with **U**, then press **U** again for a heavier follow-up.
 
@@ -23,6 +27,10 @@
 | [![Quay • Fighting through the first barricade](./images/quay-fire.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/quay-fire.jpg) | [![Cargo lift • The APC rises above the freight yard](./images/cargo-lift.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/cargo-lift.jpg) |
 | **Crane deck · 吊机维修站** | **Ironclaw · 铁螯** |
 | [![Crane deck • APC approaching the repair station under the gantry](./images/crane-deck.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/crane-deck.jpg) | [![Ironclaw • The APC faces the armoured boss at sunset](./images/ironclaw.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/ironclaw.jpg) |
+
+**Black Reef · Coastal battery ramp · 黑礁港岸防炮台坡道**
+
+[![Black Reef • Yellow dock markings beside the coastal battery ramp](./images/reef-markings.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/reef-markings.jpg)
 
 ### Missions 06–10 · 后五关
 
