@@ -2,7 +2,11 @@
 
 [![Play Breakwater now in your browser](./play.svg)](https://usazxc.github.io/breakwater/)
 
-**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11　·　[Controls · 操作指南](#controls)
+**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11.1　·　[Controls · 操作指南](#controls)
+
+**Combat audio · 打击音效**　Listen for the difference between a shield hit, a shield breaking and a weak-point hit. Land a sweep with **U**, then press **U** again for a heavier follow-up.
+
+打盾、破盾和击中弱点有不同的声音。近战命中后再按 **U** 可听到追击重击声。连射和爆炸同时发生时，重要命中和警报会更突出。右上角 **Settings → Sound Effects** 可开关音效。
 
 **01 · Black Reef**　Press **1 → Enter**. At 4 m, release **D** and hold **W** at the mint arrows. Follow the catwalk with **D + J**. Cross the gold relay to remove two guards, then descend with **S**.
 
