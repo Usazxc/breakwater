@@ -2,13 +2,29 @@
 
 [![Play Breakwater now in your browser](./play.svg)](https://usazxc.github.io/breakwater/)
 
-**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.10　·　[Controls · 操作指南](#controls)
+**[▶ Play Now · 点击直接游玩](https://usazxc.github.io/breakwater/)**　·　Desktop Web　·　V0.11　·　[Controls · 操作指南](#controls)
+
+**01 · Black Reef**　Press **1 → Enter**. At 4 m, release **D** and hold **W** at the mint arrows. Follow the catwalk with **D + J**. Cross the gold relay to remove two guards, then descend with **S**.
+
+**第一关 · 黑礁港**　按 **1 → Enter**，右行约 4 米，对准青色箭头松开 **D**，按住 **W** 上坡。按 **D + J** 边跑边打，穿过金色中继器可减少两名增援，沿下坡箭头按 **S** 返回。
+
+## Screenshots
+
+[![Black Reef • Fighting for the harbour relay on the upper catwalk](./images/reef-relay.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/reef-relay.jpg)
+
+**Three new routes · 三条高架路线**　4 m · Harbour office 港务楼　/　49 m · Cargo lift 货运升降台　/　89 m · Coastal battery 岸防炮台
+
+| **Quay · 码头交火** | **Cargo lift · 货运升降台** |
+| :---: | :---: |
+| [![Quay • Fighting through the first barricade](./images/quay-fire.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/quay-fire.jpg) | [![Cargo lift • The APC rises above the freight yard](./images/cargo-lift.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/cargo-lift.jpg) |
+| **Crane deck · 吊机维修站** | **Ironclaw · 铁螯** |
+| [![Crane deck • APC approaching the repair station under the gantry](./images/crane-deck.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/crane-deck.jpg) | [![Ironclaw • The APC faces the armoured boss at sunset](./images/ironclaw.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/ironclaw.jpg) |
+
+### Missions 06–10 · 后五关
 
 **Missions 06–10 are open.** Press **6 → Enter** for Eclipse or **0 → Enter** for the final assault. Select **Watch Demo** to see the route.
 
 **第六至第十关现已开放。** 主菜单按 **6 → Enter** 从日蚀轨道开始，按 **0 → Enter** 直达赤红堡垒。点击 **Watch Demo** 可观看当前关卡的完整演示。
-
-## Screenshots
 
 [![Eclipse • The Comet jumps through a gravity ring at the orbital station](./images/eclipse.jpg)](https://raw.githubusercontent.com/Usazxc/breakwater/main/images/eclipse.jpg)
 
@@ -44,7 +60,13 @@
 
 用电脑打开游戏，按 **Enter** 开始。默认英文，点右上角 **Settings → Language → 简体中文 → 完成** 可切换中文。
 
-**第一关试走**　开局按 **S + D** 靠近金色坡道，对齐后松开 **S**，按 **D + J** 边上坡边开火。到第一道封锁门前约 31 米处，沿蓝色箭头按 **S** 走上侧翼平台。触碰蓝球释放脉冲，按 **W** 回到主路。
+**近侧路线**　开局按 **S + D** 靠近金色坡道，对齐后松开 **S**，按 **D + J** 边上坡边开火。到第一道封锁门前约 31 米处，沿蓝色箭头按 **S** 走上侧翼平台。触碰蓝球释放脉冲，按 **W** 回到主路。
+
+**Combat**　Sprint with **Shift + A/D** and tap **V** to slide. Tap **U** after a successful sweep for a stronger follow-up. In the campaign, reflect with **R** to gain 1.55 seconds of rapid fire. Sidestep marked shots and hit shields from the side.
+
+**战斗**　按住 **Shift + A/D** 冲刺时轻按 **V** 滑铲。挥斩命中后再按 **U** 追击。战役中按 **R** 反弹普通弹可获得 1.55 秒速射。看到瞄准虚线后横移，绕到侧面打盾兵。
+
+**Checkpoint · 检查点**　Retry restores the saved score, kills and objectives. The clock continues. 战败后从检查点重试可恢复当时的总分、击破数和支线状态，计时继续。刷新或离开本局会结束本次战役。
 
 **Gravity rings**　Hold **D + K** on violet launch pads. Each ring grants 900 points and a grenade if you have space. In Missions 06–10, follow the orange arrows with **W** before the third gap for an optional repair cache. Return with **S**.
 
@@ -57,9 +79,10 @@
 | 1–9 · 0 | Select a mission on the title screen · 0 selects Mission 10 | 主菜单选关，0 选第十关 |
 | W / S · A / D | Move away or closer · Run left or right | 前后走位、左右移动 |
 | Shift | Sprint and vault low steel crates | 冲刺并自动翻越低钢箱 |
+| Shift + A/D → V | Sprint into a slide | 冲刺滑铲 |
 | J · Left click | Fire · Aim with the mouse | 连射、鼠标瞄准 |
-| U | Sweep on foot · Block ordinary bullets | 步战挥斩、斩落普通子弹 |
-| K / Space · R | Jump · Dash | 跳跃、闪避 |
+| U | Sweep · Follow up on hit · Cut ordinary bullets | 挥斩、追击、斩落普通子弹 |
+| K / Space · R | Jump · Dash or reflect | 跳跃、闪避或反弹 |
 | L · Q | Throw a grenade · Switch weapons | 手雷、换枪 |
 | E | Enter or exit a vehicle | 驾驶、离开载具 |
 | H · [ / ] · 0 | Toggle high view · Rotate · Recenter | 切换俯视、转动镜头、回正 |
